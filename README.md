@@ -1,61 +1,68 @@
-# [Your Name] - Data Analysis Portfolio
+# Christian Gamble
+### Numbers. Narratives. Strategy 
+**Strategy & Analytics  |  Business Decision Support  |  Ex-Google**
 
-Welcome! This repository contains the complete template for a professional, one-page data analysis portfolio website, hosted for free on GitHub Pages.
+---
 
-## About This Portfolio Template
+## About Me
 
-This portfolio is designed to demonstrate skills in:
-- Data visualization and storytelling
-- Data modeling and analysis
-- Creating interactive, professional dashboards
-- Transforming complex data into actionable insights
+Strategist with 10+ years of experience across transformation, 
+marketing, operations, and business performance in tech, 
+govtech, fintech, and higher education. Ex-Google.
 
-## 🚀 Projects
+I love bringing my passion for writing and numbers together 
+to tackle challenging business questions and uncover 
+opportunities. My portfolio explores how I combine data 
+analysis and strategic thinking to inform business decisions 
+and drive meaningful impact.
 
-This template is set up to showcase your best work. You can easily customize the project cards in the `index.html` file.
+## Areas of Expertise
 
-### Project Title One
-*A brief description of your project, the tools used, and the key insights derived.*
+- **Business Strategy:** Strategic planning, competitive 
+  intelligence, and opportunity assessment.
+- **Performance Analytics:** KPI development, trend analysis, 
+  and performance evaluation.
+- **Commercial & Marketing Strategy:** Market research, 
+  revenue opportunities, and customer insights.
+- **Operational Excellence:** Process optimization, 
+  quality assurance, and organizational performance.
 
-### Project Title Two
-*A brief description of your project, the tools used, and the key insights derived.*
+## Portfolio
 
-### Project Title Three
-*A brief description of your project, the tools used, and the key insights derived.*
+A collection of guided analytical projects, independent 
+case studies, and business research exploring real-world 
+strategic challenges.
+
+*Portfolio currently in development.*
+
+<!-- Add completed projects and repository links here. -->
+
+## Tools & Methodologies
+
+**Analytical Tools**
+
+Excel | SQL | Tableau | GitHub
+
+**Business & Analytical Methodologies**
+
+- Exploratory Data Analysis
+- Statistical Modeling
+- Economic Analysis
+- Competitive Benchmarking
+- Business Case Development
+- Data Visualization & Storytelling
+
+## Education & Continuous Learning
+
+Currently pursuing graduate studies at New York University, 
+exploring the application of statistical modeling, managerial 
+economics, and analytical frameworks to strategic business 
+decisions.
+
+## Let's Connect
+
+[LinkedIn](https://www.linkedin.com/in/christian-gamble/)
 
 
-## 🛠️ Skills
 
-Update the `index.html` file to reflect your personal technical skillset. The template is organized into key categories:
 
-- **Data Visualization**: Power BI, Tableau, Matplotlib, etc.
-- **Data Analysis**: SQL, Python (Pandas), R, Excel, etc.
-- **Data Modeling**: Power Query, DAX, Star Schema Design, etc.
-- **Tools**: List any other relevant tools like Power BI Service, specific cloud platforms, etc.
-
-## 💡 How to Use This Template
-
-Creating your own portfolio from this template is a simple, four-step process.
-
-### 1. Create a New Repository from this Template
-Click the green **"Use this template"** button at the top of this repository page, then select **"Create a new repository"**.
-
-### 2. Name Your Repository for GitHub Pages
-This is the most important step. To turn your portfolio into a live website, you **must** name your new repository in the following format:
-`your-username.github.io`
-*(Replace `your-username` with your actual GitHub username.)*
-
-### 3. Customize Your Portfolio
-Open the `index.html` file and begin personalizing it. The file contains helpful `<!--💡UPDATE: ... -->` comments to guide you on where to change:
-- Your name and title
-- Social media links
-- The "About Me" section
-- Your project titles, descriptions, and links
-- Your list of skills
-
-### 4. Add Your Files
-- Upload your profile photo and project preview images to the `assets/images/` folder.
-- Upload your CV (e.g., in PDF format) to the `assets/` folder.
-- Create your favicon and add it to the root folder.
-
-Once you commit your changes, your new portfolio website will be live at `https://your-username.github.io` within a few minutes!
